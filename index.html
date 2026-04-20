@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Charan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">SC<span class="dot">.</span></a>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Welcome to my portfolio</p>
+      <h1 class="hero-title">Hi, I'm <span class="highlight">Sai Charan</span><br />AI/ML Enthusiast</h1>
+      <p class="hero-subtitle">Aspiring AI/ML engineer passionate about building intelligent systems and solving real-world problems through machine learning and data science.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        <a href="resume.html" class="btn btn-outline">View Resume</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="1">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="3">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Languages Known</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="2">0</span><span class="stat-suffix">nd</span>
+          <span class="stat-label">Year of B.Tech</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-image-wrap reveal">
+        <div class="about-image-frame">
+          <div class="about-avatar">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="100" cy="80" r="45" fill="#c8956c"/>
+              <ellipse cx="100" cy="175" rx="65" ry="45" fill="#c8956c"/>
+            </svg>
+          </div>
+          <div class="about-badge">
+            <span class="badge-icon">✦</span>
+            <span>Open to Opportunities</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="section-eyebrow">About Me</p>
+        <h2 class="section-title">Building intelligent systems with <span class="highlight">curiosity & code</span></h2>
+        <p class="about-body">I'm Sai Charan, a B.Tech CSE (AI/ML) student at Manav Rachna University. I'm passionate about machine learning, data science, and building software that solves real-world problems.</p>
+        <p class="about-body">I enjoy exploring the intersection of algorithms and practical applications — from writing clean C programs to experimenting with ML models. Always learning, always building.</p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-icon">🎓</span>
+            <div>
+              <strong>B.Tech — CSE (AI/ML)</strong>
+              <span>Manav Rachna University</span>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">🤖</span>
+            <div>
+              <strong>Aspiring AI/ML Engineer</strong>
+              <span>Machine Learning · Data Science</span>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">📍</span>
+            <div>
+              <strong>India</strong>
+              <span>Available for internships & collaborations</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What I Know</p>
+        <h2 class="section-title">Skills & <span class="highlight">Expertise</span></h2>
+        <p class="section-subtitle">Technologies and concepts I'm actively learning and applying as an AI/ML student.</p>
+      </div>
+
+      <div class="skills-categories reveal">
+        <button class="skill-tab active" data-tab="programming">Programming</button>
+        <button class="skill-tab" data-tab="aiml">AI / ML</button>
+        <button class="skill-tab" data-tab="tools">Tools</button>
+      </div>
+
+      <div class="skills-panel active" id="tab-programming">
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🔵</div>
+            <h3>C Language</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            <span class="skill-level">Proficient</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">PY</div>
+            <h3>Python</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">☕</div>
+            <h3>Java (Basics)</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+            <span class="skill-level">Learning</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML / CSS</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="tab-aiml">
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🧠</div>
+            <h3>Machine Learning</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+            <span class="skill-level">Learning</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">DS</div>
+            <h3>Data Science</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="58"></div></div>
+            <span class="skill-level">Learning</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">NP</div>
+            <h3>NumPy / Pandas</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+            <span class="skill-level">Learning</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">DV</div>
+            <h3>Data Visualization</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="50"></div></div>
+            <span class="skill-level">Learning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="tab-tools">
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🐙</div>
+            <h3>Git / GitHub</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">VS</div>
+            <h3>VS Code</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            <span class="skill-level">Proficient</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">NL</div>
+            <h3>Netlify (Deployment)</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">LX</div>
+            <h3>Linux / Terminal</h3>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">My Work</p>
+        <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+        <p class="section-subtitle">Projects I've built while learning and growing as a developer.</p>
+      </div>
+
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="c">C Language</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal" data-category="c">
+          <div class="project-image">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #c8956c 0%, #e8b89a 100%);">
+              <span class="project-emoji">🧮</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light" aria-label="View Calculator live on Netlify">Live Demo</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light" aria-label="View Calculator source code on GitHub">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">C Language</span><span class="tag">CLI</span><span class="tag">Netlify</span>
+            </div>
+            <h3 class="project-title">Calculator — C Language</h3>
+            <p class="project-desc">A command-line calculator that performs arithmetic operations. Built to reinforce C programming fundamentals including input handling, control flow, and memory management.</p>
+            <div class="project-meta">
+              <span class="meta-item">📅 2024</span>
+              <span class="meta-item">⚙️ Systems Programming</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Let's connect and <span class="highlight">build together</span></h2>
+        <p class="contact-body">Whether you have a project idea, an internship opportunity, or just want to connect — feel free to reach out. I'm always open to learning and collaborating.</p>
+        <div class="contact-details">
+          <a href="mailto:boyasaicharanb@gmail.com" class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <span>boyasaicharanb@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+918143117331" class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <span>+91 8143117331</span>
+            </div>
+          </a>
+          <div class="contact-item">
+            <span class="contact-icon">🎓</span>
+            <div>
+              <strong>University</strong>
+              <span>Manav Rachna University</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>India</strong>
+              <span>Open to remote internships</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/boyasaicharan-boyasaicharan-702814404" class="social-btn" aria-label="LinkedIn profile">in</a>
+          <a href="https://github.com/boyasaicharanboyasaicharan8-svg" class="social-btn" aria-label="GitHub profile">GH</a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required autocomplete="name" />
+            <span class="field-error" id="name-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required autocomplete="email" />
+            <span class="field-error" id="email-error" role="alert"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject <span aria-hidden="true">*</span></label>
+          <input type="text" id="subject" name="subject" placeholder="Internship Inquiry / Collaboration" required />
+          <span class="field-error" id="subject-error" role="alert"></span>
+        </div>
+        <div class="form-group">
+          <label for="type">Inquiry Type</label>
+          <select id="type" name="type">
+            <option value="" disabled selected>Select a type</option>
+            <option value="internship">Internship Opportunity</option>
+            <option value="collaboration">Project Collaboration</option>
+            <option value="mentorship">Mentorship</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or what you'd like to discuss..." required></textarea>
+          <span class="field-error" id="message-error" role="alert"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+          <span class="btn-text">Send Message</span>
+          <span class="btn-loader" aria-hidden="true"></span>
+        </button>
+        <div class="form-success" id="form-success" role="status" aria-live="polite">
+          ✅ Message sent! I'll get back to you soon.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="nav-logo">SC<span class="dot">.</span></a>
+      <p class="footer-copy">© 2026 Sai Charan. CSE AI/ML · Manav Rachna University.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
